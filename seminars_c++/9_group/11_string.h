@@ -7,6 +7,14 @@ class String {
     size_t size_ = 0u;
     char* data_ = nullptr; // m_data
 
+    class s_iterator {
+        char* ptr_;
+    public:
+        s_iterator(char* ptr): ptr_(ptr) {}
+        char* operator++();
+    };
+
+
 public:
     String();
     String(size_t, char);
